@@ -1,17 +1,30 @@
-# expense_tracker
+# 💰 Expense Tracker
 
-A new Flutter project.
+A simple, offline expense tracking app built with Flutter — add expenses, see them listed, and keep a running total, all stored locally.
 
-## Getting Started
+## ✨ Features
+- Add new expenses with title & amount
+- View all expenses in a clean list
+- Live running total of all expenses
+- Delete expenses
+- Fully offline — powered by Hive local database
+- Data persists after app restart
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+- **Flutter** & **Dart**
+- **Hive** — local NoSQL storage
+- **Provider** — state management
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Getting Started
+```bash
+git clone https://github.com/ratulanik/expense_tracker.git
+cd expense_tracker
+flutter pub get
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📸 Screenshots
+_(coming soon)_
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+Built by [Anik Chakraborty](https://github.com/ratulanik)
